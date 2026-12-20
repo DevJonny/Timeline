@@ -37,5 +37,9 @@
     "workbox-build": "^7.4.1",
     "workbox-window": "^7.4.1",
     "zod": "^4.4.3"
+  },
+  "overrides": {
+    "glob": ">=14.0.6",
+    "minimatch": ">=11.0.8"
   }
 }
